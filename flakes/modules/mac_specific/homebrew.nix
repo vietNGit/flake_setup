@@ -38,6 +38,7 @@
       "ghostty"
       "kate"
       "visual-studio-code"
+      "netbeans"
 
       "wpsoffice"
 
