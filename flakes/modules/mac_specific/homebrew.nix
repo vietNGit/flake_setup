@@ -41,6 +41,7 @@
       "netbeans"
 
       "wpsoffice"
+      "notion"
 
       "logi-options+"
 

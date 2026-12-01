@@ -17,7 +17,7 @@
 
     orbstack
 
-    notion-app
+    # notion-app
 
     google-chrome
     # firefox
