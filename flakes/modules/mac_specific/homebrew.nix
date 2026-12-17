@@ -39,6 +39,7 @@
       "kate"
       "visual-studio-code"
       "netbeans"
+      "block-goose"
 
       "wpsoffice"
       "notion"
