@@ -40,6 +40,7 @@
       "visual-studio-code"
       "netbeans"
       "block-goose"
+      "deepseek-harness"
 
       "wpsoffice"
       "notion"
